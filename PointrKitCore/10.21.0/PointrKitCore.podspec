@@ -14,7 +14,7 @@ Pod::Spec.new do |s|
     Pointr iOS SDK. Requires `POINTR_SDK_TOKEN` environment variable to be set.
   DESC
 
-  s.source = { http: "https://pointrapps.blob.core.windows.net/sdk/ios/PointrKitCore/#{s.version}/PointrKitCore.zip?#{ENV['POINTR_SDK_TOKEN']}" }
+  s.source = { http: "https://pointrapps.blob.core.windows.net/sdk/ios/PointrKitCore/#{s.version}/PointrKitCore.zip?#{ENV['POINTR_SDK_TOKEN']}", sha256: "107b4e5ed72a83df40cd6d67e78fc6788b2ae8a710cd83b9ba690628d63ba1c5" }
 
   s.platform = :ios, '15.0'
   s.swift_versions = ['5.9']
